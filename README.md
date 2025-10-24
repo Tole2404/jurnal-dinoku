@@ -1,66 +1,243 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📚 Dinoku - Jurnal Pemantauan 7 Kebiasaan Anak TK
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind">
+  <img src="https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
-## About Laravel
+## 📖 Tentang Dinoku
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**Dinoku** adalah aplikasi web berbasis Laravel untuk pemantauan dan pencatatan **7 Kebiasaan Baik Anak Taman Kanak-Kanak (TK)**. Aplikasi ini dirancang untuk membantu guru dan orang tua dalam memantau perkembangan karakter anak secara terstruktur dan sistematis.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🎯 Tujuan Aplikasi
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Memudahkan guru dalam mencatat perkembangan kebiasaan baik anak didik
+- Memberikan transparansi kepada orang tua tentang perkembangan anak di sekolah
+- Menyediakan data terstruktur untuk evaluasi perkembangan karakter anak
+- Meningkatkan kolaborasi antara guru dan orang tua dalam pendidikan karakter
 
-## Learning Laravel
+### ✨ Keunggulan & Inovasi
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+1. **Sistem Multi-Role Terintegrasi**
+   - Dashboard khusus untuk Admin, Guru, dan Orang Tua
+   - Akses data yang disesuaikan dengan peran pengguna
+   - Keamanan data dengan autentikasi terpisah
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+2. **Pemantauan Real-Time**
+   - Pencatatan harian kebiasaan anak oleh guru
+   - Notifikasi langsung ke orang tua
+   - Visualisasi perkembangan dalam bentuk grafik dan statistik
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+3. **Laporan Komprehensif**
+   - Export data ke PDF dan Excel
+   - Laporan berkala (harian, mingguan, bulanan)
+   - Analisis perkembangan per anak atau per kelas
 
-## Laravel Sponsors
+## 🚀 Fitur Utama
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 👨‍💼 Admin
+- ✅ Manajemen data guru dan orang tua
+- ✅ Manajemen data siswa dan kelas
+- ✅ Konfigurasi 7 kebiasaan yang dipantau
+- ✅ Dashboard statistik keseluruhan
+- ✅ Export laporan komprehensif
 
-### Premium Partners
+### 👩‍🏫 Guru
+- ✅ Input jurnal harian per siswa
+- ✅ Pencatatan 7 kebiasaan baik
+- ✅ Catatan tambahan dan observasi
+- ✅ Lihat riwayat perkembangan siswa
+- ✅ Komunikasi dengan orang tua
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 👨‍👩‍👧 Orang Tua
+- ✅ Lihat perkembangan anak secara real-time
+- ✅ Riwayat jurnal harian
+- ✅ Grafik perkembangan kebiasaan
+- ✅ Download laporan perkembangan
+- ✅ Komunikasi dengan guru
 
-## Contributing
+## 🛠️ Teknologi yang Digunakan
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- **Backend:** Laravel 11.x
+- **Frontend:** Blade Templates, TailwindCSS, Alpine.js
+- **Database:** MySQL
+- **Authentication:** Laravel Breeze (Multi-Auth)
+- **Export:** DomPDF, Maatwebsite Excel
+- **Charts:** Chart.js
+- **Icons:** Heroicons
 
-## Code of Conduct
+## 📋 Persyaratan Sistem
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- MySQL >= 8.0
+- Web Server (Apache/Nginx)
 
-## Security Vulnerabilities
+## 🔧 Instalasi
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 1. Clone Repository
 
-## License
+```bash
+git clone https://github.com/username/jurnal-dinoku.git
+cd jurnal-dinoku
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 2. Install Dependencies
+
+```bash
+# Install PHP dependencies
+composer install
+
+# Install Node dependencies
+npm install
+```
+
+### 3. Konfigurasi Environment
+
+```bash
+# Copy file .env.example
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+```
+
+### 4. Konfigurasi Database
+
+Edit file `.env` dan sesuaikan dengan konfigurasi database Anda:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=db_tk
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 5. Migrasi Database
+
+```bash
+# Jalankan migrasi
+php artisan migrate
+
+# (Opsional) Jalankan seeder untuk data dummy
+php artisan db:seed
+```
+
+### 6. Build Assets
+
+```bash
+# Development
+npm run dev
+
+# Production
+npm run build
+```
+
+### 7. Jalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+Aplikasi akan berjalan di `http://localhost:8000`
+
+## 👤 Akun Default
+
+Setelah menjalankan seeder, Anda dapat login dengan akun berikut:
+
+### Admin
+- Email: `admin@dinoku.com`
+- Password: `password`
+
+### Guru
+- Email: `guru@dinoku.com`
+- Password: `password`
+
+### Orang Tua
+- Email: `orangtua@dinoku.com`
+- Password: `password`
+
+> ⚠️ **Penting:** Segera ubah password default setelah login pertama kali!
+
+## 📁 Struktur Project
+
+```
+jurnal_dinoku/
+├── app/
+│   ├── Http/Controllers/
+│   │   ├── Admin/          # Controller untuk Admin
+│   │   ├── Teacher/        # Controller untuk Guru
+│   │   ├── Parent/         # Controller untuk Orang Tua
+│   │   └── Auth/           # Authentication Controllers
+│   ├── Models/             # Eloquent Models
+│   └── Providers/          # Service Providers
+├── database/
+│   ├── migrations/         # Database Migrations
+│   └── seeders/            # Database Seeders
+├── resources/
+│   ├── views/
+│   │   ├── admin/          # Views untuk Admin
+│   │   ├── teacher/        # Views untuk Guru
+│   │   ├── parent/         # Views untuk Orang Tua
+│   │   └── layouts/        # Layout Templates
+│   └── js/                 # JavaScript Files
+├── routes/
+│   └── web.php             # Web Routes
+└── public/                 # Public Assets
+```
+
+## 🔐 Keamanan
+
+- ✅ Multi-authentication dengan guard terpisah
+- ✅ CSRF Protection
+- ✅ Password hashing dengan bcrypt
+- ✅ Input validation & sanitization
+- ✅ SQL Injection protection (Eloquent ORM)
+- ✅ XSS Protection
+
+## 📊 Database Schema
+
+Aplikasi ini menggunakan beberapa tabel utama:
+
+- `users` - Data pengguna (admin, guru, orang tua)
+- `students` - Data siswa
+- `classes` - Data kelas
+- `habits` - Data 7 kebiasaan yang dipantau
+- `journals` - Jurnal harian siswa
+- `journal_habits` - Detail kebiasaan per jurnal
+
+## 🤝 Kontribusi
+
+Kontribusi selalu diterima! Jika Anda ingin berkontribusi:
+
+1. Fork repository ini
+2. Buat branch fitur baru (`git checkout -b feature/AmazingFeature`)
+3. Commit perubahan (`git commit -m 'Add some AmazingFeature'`)
+4. Push ke branch (`git push origin feature/AmazingFeature`)
+5. Buat Pull Request
+
+## 📝 License
+
+Project ini dibuat untuk keperluan pendidikan dan pengembangan sistem informasi pendidikan.
+
+## 📧 Kontak
+
+Untuk pertanyaan atau saran, silakan hubungi:
+
+- Email: support@dinoku.com
+- Website: [dinoku.com](https://dinoku.com)
+
+## 🙏 Acknowledgments
+
+- Tim KKN yang telah mendukung pengembangan aplikasi ini
+- Sekolah TK yang telah memberikan masukan berharga
+- Laravel Community untuk framework yang luar biasa
+
+---
+
+<p align="center">Dibuat dengan ❤️ untuk pendidikan karakter anak Indonesia</p>
